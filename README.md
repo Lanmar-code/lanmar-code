@@ -55,7 +55,6 @@ I don't spend my days writing boilerplate syntax line by line. I combine hands-o
 ![Link Budget Calculator](https://img.shields.io/badge/Link_Budget_Calculator-111111?style=flat-square)
 ![DWDM Simulator](https://img.shields.io/badge/DWDM_Simulator-111111?style=flat-square)
 ![NMS](https://img.shields.io/badge/NMS-111111?style=flat-square)
-![GIS](https://img.shields.io/badge/GIS-111111?style=flat-square)
 
 
 ---
