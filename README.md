@@ -32,8 +32,10 @@ I don't spend my days writing boilerplate syntax line by line. I combine hands-o
 ### 🧩 Orchestration & Stack
 
 **AI Agents & Workflow**  
+![Gemini Antigravity](https://img.shields.io/badge/Gemini_Antigravity-111111?style=flat-square&logo=googlegemini&logoColor=4285F4)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-111111?style=flat-square&logo=anthropic&logoColor=F59E0B)
 ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=10B981)
+![Hermes](https://img.shields.io/badge/Hermes-111111?style=flat-square&logoColor=10B981)
 ![Agentic Workflows](https://img.shields.io/badge/Agent_Orchestration-111111?style=flat-square&logoColor=F59E0B)
 
 **Application & Infrastructure**  
@@ -47,8 +49,14 @@ I don't spend my days writing boilerplate syntax line by line. I combine hands-o
 ![Docker](https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=2496ED)
 
 **Domain Expertise**  
-![Fiber Optic & FTTH](https://img.shields.io/badge/Fiber_Optic_&_FTTH-111111?style=flat-square&logoColor=10B981)
-![Optical Schematics](https://img.shields.io/badge/Core_Splicing_&_OTDR-111111?style=flat-square&logoColor=F59E0B)
+![FTTH](https://img.shields.io/badge/FTTH-111111?style=flat-square)
+![DWDM](https://img.shields.io/badge/DWDM-111111?style=flat-square)
+![Core Splicing & OTDR](https://img.shields.io/badge/Core_Splicing_&_OTDR-111111?style=flat-square)
+![Link Budget Calculator](https://img.shields.io/badge/Link_Budget_Calculator-111111?style=flat-square)
+![DWDM Simulator](https://img.shields.io/badge/DWDM_Simulator-111111?style=flat-square)
+![NMS](https://img.shields.io/badge/NMS-111111?style=flat-square)
+![GIS](https://img.shields.io/badge/GIS-111111?style=flat-square)
+
 
 ---
 
