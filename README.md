@@ -23,7 +23,7 @@ I don't spend my days writing boilerplate syntax line by line. I combine hands-o
 
 | Project | Focus | Status |
 | :--- | :--- | :--- |
-| **FONI (`FONI-SPLICE`)** | Visual fiber-optic core connection schematics & splicing workflow web app (replacing manual Visio/CAD diagrams) | `Private • Active` |
+| **FONI** | Visual fiber-optic core connection schematics & splicing workflow web app (replacing manual Visio/CAD diagrams) | `Private • Active` |
 | **Finwis** | Double-entry ledger engine and personal/business financial tracking web application | `Private • MVP` |
 | **Marapak** | Next-generation tool currently incubating under the Lanmar-code umbrella | `Private • In Progress` |
 
