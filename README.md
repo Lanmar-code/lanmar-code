@@ -38,6 +38,7 @@ I don't spend my days writing boilerplate syntax line by line. I combine hands-o
 
 **Application & Infrastructure**  
 ![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=3178C6)
+![Rust](https://img.shields.io/badge/Rust-111111?style=flat-square&logo=rust&logoColor=F74C00)
 ![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
 ![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=FFD43B)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=4169E1)
