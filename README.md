@@ -12,7 +12,7 @@ I don't spend my days writing boilerplate syntax line by line. I combine hands-o
 ### ⚡ How I Build
 
 - **Domain-First Architecture:** Translating field workflows, data models, and operational pain points into clear system blueprints.
-- **AI Agent Orchestration:** Directing autonomous and terminal-based coding agents (**Claude Code**, **Codex**, **OpenClaw**, **Hermes**) across iterative development, automated testing, and deployment pipelines.
+- **AI Agent Orchestration:** Directing autonomous and terminal-based coding agents (**Google Antigravity**, **Claude Code**, **Codex**, **OpenClaw**, **Hermes**) across iterative development, automated testing, and deployment pipelines.
 - **Ship & Refine:** Rapidly prototyping, verifying through staging environments, and shipping clean, dark-mode-first tools.
 
 ---
